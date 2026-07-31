@@ -27,8 +27,8 @@ const PortfolioPage: React.FC = () => {
   return (
     <Fragment>
       <Head>
-        <title>Portfolio | AETHER DESIGN</title>
-        <meta name="description" content="Portfolio page for Aether" />
+        <title>Portfolio | NT</title>
+        <meta name="description" content="Portfolio page for NT" />
       </Head>
       <div className={classes["portfolio-page"]}>
         <header

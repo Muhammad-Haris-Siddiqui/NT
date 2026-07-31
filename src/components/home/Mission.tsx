@@ -24,18 +24,18 @@ const Feature: React.FC = () => {
     >
       <div className={classes["feature-title"]}>
         <h1>
-          DESIGN WITH <span>PURPOSE</span>
+          BUILD WITH <span>PURPOSE</span>
         </h1>
       </div>
       <div className={classes["feature-box"]}>
         <h2>
-          <span className="highlight-2">YOUR BRAND.</span> YOUR STYLE.
+          <span className="highlight-2">YOUR VISION.</span> OUR CODE.
         </h2>
         <div className={classes.accent}></div>
         <p>
-          Take your business to the stratosphere with our web design and development
-          service. Harnessing creativity and technical prowess, Aether craft&apos;s
-          powerful compelling web experiences that propel your
+          Scale your business and stay protected with professional, high-impact
+          digital solutions. Harnessing strategy and technical expertise, NT
+          builds software, web, and mobile experiences that propel your
           business to new heights of success.
         </p>
       </div>

@@ -18,10 +18,10 @@ const DevelopmentPage: React.FC = () => {
   return (
     <Fragment>
       <Head>
-        <title>DEVELOPMENT | AETHER</title>
+        <title>Digital Strategy | NT</title>
         <meta
           name="description"
-          content="AETHER service page for AETHER"
+          content="Digital strategy service page for NT"
         />
       </Head>
       <div className={classes["service-page"]}>
@@ -31,25 +31,25 @@ const DevelopmentPage: React.FC = () => {
         >
           <div className={classes["service-hero-overlay"]}>
             <div className={classes["hero-text"]}>
-              <h1>DEVELOPMENT</h1>
-              <h2>CYBER SPACE</h2>
+              <h1>Digital Strategy</h1>
+              <h2>A Roadmap For Growth</h2>
             </div>
           </div>
         </header>
         <section className={classes["service-section"]}>
-          <h1>From Dream to Reality</h1>
+          <h1>From Vision To Execution</h1>
           <p>
-            At Tieton Construction, our residential construction service crafts
-            homes that epitomize elegance, functionality, and timelessness. Each
-            residence is more than a dwelling; it&apos;s a thoughtful investment
-            in your future. Our commitment to quality ensures not just beautiful
-            structures but enduring homes, designed for comfort and growth. With
-            meticulous attention to detail and a focus on timeless design, we
-            create spaces that are not only perfect for today but for the
-            cherished moments of tomorrow—a place where families can thrive and
-            create lasting memories.
+            At NT, our digital strategy service crafts roadmaps that align
+            technology, marketing, and business goals into one cohesive plan.
+            Every engagement is more than a set of recommendations; it&apos;s
+            a practical investment in your future. Our commitment to
+            data-driven planning ensures not just good ideas but measurable
+            outcomes, designed for growth today and resilience tomorrow. With
+            close attention to your market and a focus on long-term impact,
+            we build strategies that put your business in a position to
+            thrive and capture lasting opportunities.
           </p>
-         
+
         </section>
       
       </div>

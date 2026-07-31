@@ -10,33 +10,33 @@ const AboutPage: React.FC = () => {
   return (
     <Fragment>
       <Head>
-        <title>About | AETHER DESIGN</title>
-        <meta name="description" content="About page for Aether Design" />
+        <title>About | NT</title>
+        <meta name="description" content="About page for NT" />
       </Head>
       <div className={classes["about-page"]}>
         <Hero />
         <section className={classes["about-section"]}>
-          <h1>DRIVEN BY CREATIVE PASSION</h1>
+          <h1>DRIVEN BY DIGITAL INNOVATION</h1>
           <div className={classes.accent}></div>
           <div className={classes["blurb"]}>
             <p>
               &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Founded
-              in 2023 by Brock Dallman, Aether has thrived by upholding core
-              values of quality, integrity, and community. Evolving to meet the
-              demands of our fast-paced world, we remain committed to delivering
-              exceptional web development services. With a focus on
-              craftsmanship and ethical practices, we build not only awesome
-              websites but enduring relationships with the clients serve.
-              Explore our journey and discover how we transform visions into
-              quality-built realities.
+              in 2023, NT has thrived by upholding core values of quality,
+              integrity, and innovation. Evolving to meet the demands of our
+              fast-paced digital world, we remain committed to delivering
+              exceptional software, web, and digital strategy services. With a
+              focus on craftsmanship and ethical practices, we build not only
+              powerful digital products but enduring relationships with the
+              clients we serve. Explore our journey and discover how we
+              transform visions into scalable, quality-built realities.
             </p>
             <p>
               &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;At
-              Aether, our commitment revolves around you—the customer.
-              Experience worry-free projects as we blend craftsmanship with
-              efficiency, ensuring beautiful results delivered on time. Trust us
-              to bring your vision to life, surpassing expectations with every
-              detail and timeline met.
+              NT, our commitment revolves around you—the customer. Experience
+              worry-free projects as we blend technical expertise with
+              efficiency, ensuring high-impact results delivered on time.
+              Trust us to bring your vision to life, surpassing expectations
+              with every detail and deadline met.
             </p>
           </div>
         </section>
@@ -46,20 +46,21 @@ const AboutPage: React.FC = () => {
           <div className={classes.accent}></div>
           <div className={classes["team-member"]}>
             <div className={classes["tm-text"]}>
-              <h1>BROCK DALLMAN</h1>
+              <h1>THE NT TEAM</h1>
               <h2>
-                Lead Designer <span>|</span> Developer <span>|</span> Creator
+                Strategists <span>|</span> Developers <span>|</span> Innovators
               </h2>
               <div className={classes["tm-accent"]}></div>
               <p>
-                Creating and learning things as always been my passion. I take
-                inspiration from everywhere and converge it all with a different
-                spin. As the core member of AETHER, I love a new challenge and
-                look forward to working with you to create something new!
+                Building and innovating has always been at our core. We draw
+                inspiration from every industry and combine it with technical
+                expertise to deliver forward-thinking digital solutions. As
+                the team behind NT, we love a new challenge and look forward
+                to helping you build something extraordinary!
               </p>
             </div>
             <div className={classes["tm-img__container"]}>
-              <Image src={brock} alt="Brock Dallman" />
+              <Image src={brock} alt="NT team member" />
             </div>
           </div>
         </section>

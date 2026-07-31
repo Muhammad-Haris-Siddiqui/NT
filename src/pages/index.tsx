@@ -21,8 +21,8 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>AETHER DESIGN</title>
-        <meta name="description" content="AETHER DESIGN | homepage" />
+        <title>NT</title>
+        <meta name="description" content="NT | homepage" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>

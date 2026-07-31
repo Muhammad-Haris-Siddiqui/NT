@@ -29,7 +29,7 @@ const FeatureTwo: React.FC = () => {
       >
         <div className={classes["feature-box__overlay"]}>
           <div className={classes["feature-box__img-container"]}>
-            <Image src={modern} alt="abstract Image" />
+            <Image src={modern} alt="abstract Image" fill />
           </div>
           <div className={classes["feature-box__text-container"]}>
             <h1>
@@ -38,10 +38,10 @@ const FeatureTwo: React.FC = () => {
 
             <div className={classes.accent}></div>
             <p>
-              Our mission is to give your business an outstanding web presence
-              by the merger of form and functionality. We cultivate your brands
-              growth with creativity and technology to deliver a dynamic,
-              outstanding user experience for your customers.
+              Our mission is to give your business a competitive digital edge
+              through the merger of strategy, technology, and design. We scale
+              your brand&apos;s growth with innovation and engineering to
+              deliver dynamic, high-impact experiences for your customers.
             </p>
             <Link href="/about" className="button">
               ABOUT US

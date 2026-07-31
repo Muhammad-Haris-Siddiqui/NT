@@ -15,8 +15,7 @@ const Footer: React.FC = () => {
     <footer className={classes.footer}>
       <div className={classes["footer-bottom-row"]}>
         <div className={classes["footer-text"]}>
-          <p>&copy; {`${year}  AETHER All Right Reserved`}</p>
-          <p>Website by Brock Dallman</p>
+          <p>&copy; {`${year} NT. All Rights Reserved`}</p>
         </div>
 
         <div className={classes["logo-container"]}>

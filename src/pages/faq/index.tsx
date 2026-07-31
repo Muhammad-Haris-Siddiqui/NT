@@ -18,10 +18,10 @@ const FaqPage: React.FC = () => {
   return (
     <Fragment>
       <Head>
-        <title>FAQ | AETHER DESIGN</title>
+        <title>FAQ | NT</title>
         <meta
           name="description"
-          content="Frequently Asked Questions page for Aether Design"
+          content="Frequently Asked Questions page for NT"
         />
       </Head>
       <div className={classes["faq-page"]}>
@@ -43,23 +43,23 @@ const FaqPage: React.FC = () => {
               {
                 question: "What services do you provide?",
                 answer:
-                  "We provide web development, web design and general graphic design to help make your brand succesful.",
+                  "We provide web development, software development, mobile app development, and digital strategy services to help your business scale and succeed online.",
               },
               {
                 question:
-                  "How long does it take for the average website to be completed?",
+                  "How long does it take for the average project to be completed?",
                 answer:
-                  "Usually around a couple weeks but it can vary greatly depending on complexity and features.",
+                  "Timelines vary by project scope and complexity, but most web and software projects are completed within a few weeks to a couple of months.",
               },
               {
-                question: "How much for a completely customized website?",
+                question: "How much does a custom digital solution cost?",
                 answer:
-                  "A completey customized website can cost from five to eight thousand dollars depending on features and that amount of features.",
+                  "Pricing depends on the scope, features, and complexity of your project. Reach out to us for a personalized quote tailored to your business needs.",
               },
               {
-                question: "How much does a basic business website cost",
+                question: "Do you offer ongoing support after launch?",
                 answer:
-                  "A basic business web site with 5 pages costs two thousand dollars.  This includes three rounds of revisions so you can change it to your satisfaction.  Every revision session after that will cost an  additional 300 dollars.",
+                  "Yes, we offer ongoing maintenance, support, and digital strategy consulting to help your product grow long after launch.",
               },
             ]}
           />

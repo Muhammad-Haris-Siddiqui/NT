@@ -34,10 +34,10 @@ const BrandingPage: React.FC = () => {
   return (
     <Fragment>
       <Head>
-        <title>Brainding | Aether</title>
+        <title>Software Development | NT</title>
         <meta
           name="description"
-          content="Branding service page for Aether"
+          content="Software development service page for NT"
         />
       </Head>
       <div className={classes["service-page"]}>
@@ -47,23 +47,22 @@ const BrandingPage: React.FC = () => {
         >
           <div className={classes["service-hero-overlay"]}>
             <div className={classes["hero-text"]}>
-              <h1>Branding</h1>
-              <h2>Beautiful Transformations</h2>
+              <h1>Software Development</h1>
+              <h2>Engineered To Scale</h2>
             </div>
           </div>
         </header>
         <section className={classes["service-section"]}>
-          <h1>Rejuvante Your Home</h1>
+          <h1>Build Technology That Grows With You</h1>
           <p>
-            At Tieton Construction, our home remodeling service turns your
-            vision into reality, transcending the limits of possibility. Whether
-            it&apos;s a rejuvenated kitchen, a luxurious bathroom, or a complete
-            home transformation, our skilled team excels at making dreams come
-            to life. With a commitment to quality and attention to detail, we
-            ensure each remodel enhances the functionality, beauty, and overall
-            value of your home. Experience the profound impact of our remodeling
-            expertise as we reimagine and elevate your living spaces, creating a
-            home that reflects your unique lifestyle and aspirations.
+            At NT, our software development service turns your business
+            logic into secure, scalable systems, whether that&apos;s a custom
+            internal tool, a SaaS platform, or an enterprise integration. Our
+            engineers combine deep technical expertise with agile delivery to
+            ship reliable software on time. We ensure every system we build
+            enhances your efficiency, security, and long-term growth,
+            creating technology that reflects your business&apos;s unique
+            operations and ambitions.
           </p>
         </section>
     

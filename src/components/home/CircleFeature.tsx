@@ -41,13 +41,13 @@ const CircleFeature = () => {
         }`}
       >
         <h1>
-          LET THE <span className="highlight-1">CREATIVITY </span>&nbsp;FLOW
+          LET <span className="highlight-1">INNOVATION </span>&nbsp;LEAD
         </h1>
         <div className={classes.accent}></div>
         <p>
-          Aether works with you to enhance your brand by conceiving bold
-          artistic designs and translating them into an immersive and memorable
-          website that will leave a lasting impression on your customers.
+          NT works with you to accelerate your business through custom
+          software, web, and mobile solutions engineered to make a lasting
+          impact on your customers.
         </p>
         <Link href="/services" className="button">
           OUR SERVICES

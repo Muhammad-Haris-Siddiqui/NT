@@ -48,8 +48,8 @@ const EclipseFeature = () => {
         <div className={classes.accent}></div>
         <p>
           We sit down with you to find out your unique needs and preferences and
-          then translate them to a beautiful, responsive website that can grow
-          with your business. At Aether your needs are out number one priority.
+          then translate them into powerful, scalable digital solutions that can
+          grow with your business. At NT your needs are our number one priority.
         </p>
       </div>
       <div className={classes.feature}>
@@ -61,11 +61,10 @@ const EclipseFeature = () => {
         </div>
         <div className={classes.accent}></div>
         <p>
-          At Aether we specialize in the NextJS framework, which is a javascript
-          framework which features server side rendering and superior search
-          engine optimization. In Leyman&apos;s terms, NextJS allows for a
-          lightning fast website that is easy for your potential customers to
-          find on the web.
+          At NT we specialize in modern web and software frameworks engineered
+          for speed, scalability, and superior search engine optimization. In
+          simple terms, our technology stack means a lightning fast product
+          that&apos;s easy for your potential customers to find and use.
         </p>
       </div>
 
@@ -78,10 +77,10 @@ const EclipseFeature = () => {
         </div>
         <div className={classes.accent}></div>
         <p>
-          Aether takes pride in our stylish designs! There&apos;s a lot of bland
-          and uninspiring websites out there. We strive to make your website
-          stand out and deviver a unique and captivating experience that have
-          your customers returning time and time again!
+          NT takes pride in high-impact digital craftsmanship! There&apos;s a
+          lot of bland and uninspiring software out there. We strive to make
+          your product stand out and deliver a unique and captivating
+          experience that has your customers returning time and time again!
         </p>
       </div>
       <div className={classes.bg}></div>

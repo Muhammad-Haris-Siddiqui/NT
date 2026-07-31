@@ -38,7 +38,7 @@ const FeatureOverlay: React.FC = () => {
           }`}
         >
           <h1>
-            DESIGN.&nbsp;<span>DEVELOP.&nbsp;</span>DEPLOY.
+            STRATEGIZE.&nbsp;<span>BUILD.&nbsp;</span>SCALE.
           </h1>
         </div>
       </div>

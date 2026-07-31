@@ -41,14 +41,14 @@ const FeatureTwo: React.FC = () => {
       >
         <div className={classes["feature-box__text-container"]}>
           <h1>
-            BUILDING BETTER <span>WORLDS</span>
+            BUILDING BETTER <span>BUSINESSES</span>
           </h1>
 
           <div className={classes.accent}></div>
           <p>
-            We specialize in building beautiful, intuitive websites that deliver
-            a rich user experience and feature your business content in an
-            elegant and meaningful way. Have a look at some of our projects.
+            We specialize in building high-impact software, websites, and
+            mobile apps that deliver rich user experiences and drive real
+            business results. Have a look at some of our projects.
           </p>
           <Link href="/portfolio" className="button">
             OUR WORK

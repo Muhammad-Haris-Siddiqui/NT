@@ -26,10 +26,10 @@ const Hero: React.FC = () => {
       </div>
 
       <div className={classes["hero-text"]}>
-        <h1 className={classes["highlight-1"]}>FORTUNE</h1>
-        <h1>FAVORS</h1>
+        <h1 className={classes["highlight-1"]}>SCALE</h1>
+        <h1>YOUR BUSINESS</h1>
         <h1>
-          THE <span className={classes["highlight-2"]}>BOLD.</span>
+          STAY <span className={classes["highlight-2"]}>PROTECTED.</span>
         </h1>
       </div>
       <Image className={classes.shard} src={shard} alt="shard" />

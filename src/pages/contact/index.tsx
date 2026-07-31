@@ -37,10 +37,10 @@ const ContactPage: React.FC = () => {
   return (
     <Fragment>
       <Head>
-        <title>Contact | AETHER DESIGN</title>
+        <title>Contact | NT</title>
         <meta
           name="description"
-          content="Contact page for Aether Design"
+          content="Contact page for NT"
         />
       </Head>
       <div className={classes["contact-page"]}>

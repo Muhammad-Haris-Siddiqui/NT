@@ -13,16 +13,15 @@ const TripleFeature: React.FC = () => {
     <section className={classes.section}>
       <div className={classes.feature}>
         <div className={classes["feature-text"]}>
-          <Image src={create} alt="Design icon" />
+          <Image src={create} alt="Strategy icon" />
           <h2>
-            <span>01</span>&nbsp;DESIGN
+            <span>01</span>&nbsp;STRATEGY
           </h2>
           <div className={classes.accent}></div>
           <p>
-            Unleash the power of a visually stunning and uniquely tailored brand
-            identity with our design service. From eye-catching logos to
-            captivating website layouts, we transform your vision into a
-            cohesive and memorable visual story.
+            Unleash the power of a tailored digital strategy built around your
+            business goals. From market positioning to technology roadmaps, we
+            transform your vision into a clear, actionable plan for growth.
           </p>
         </div>
         <div className={classes["feature-img-container"]}>
@@ -31,16 +30,15 @@ const TripleFeature: React.FC = () => {
       </div>
       <div className={classes.feature}>
         <div className={classes["feature-text"]}>
-          <Image src={code} alt="Design icon" />
+          <Image src={code} alt="Develop icon" />
           <h2>
             <span>02</span>&nbsp;DEVELOP
           </h2>
           <div className={classes.accent}></div>
           <p>
-            Aether utilizes the latest in web technologies to transform your
-            dream design into a beautiful, impactful, interactive website which
-            will look stellar on any device and deliver a memorable user
-            experience.
+            NT utilizes the latest in web, software, and mobile technologies
+            to transform your ideas into powerful, scalable products that
+            perform beautifully across every device.
           </p>
         </div>
         <div className={classes["feature-img-container"]}>
@@ -49,16 +47,16 @@ const TripleFeature: React.FC = () => {
       </div>
       <div className={classes.feature}>
         <div className={classes["feature-text"]}>
-          <Image src={earth} alt="Design icon" />
+          <Image src={earth} alt="Transform icon" />
           <h2>
-            <span>03</span>&nbsp;DEPLOY
+            <span>03</span>&nbsp;TRANSFORM
           </h2>
           <div className={classes.accent}></div>
           <p>
-            Time for your brand to blast off! AETHER will help you secure a
-            custom web domain if you don&apos;t already have one. Then we deploy
-            your site to the web on a safe and secure web server, protected with
-            SSL encryption.
+            Time to future-proof your business! NT helps you embrace digital
+            transformation, modernizing your operations and deploying secure,
+            reliable systems protected with SSL encryption that you can grow
+            on for years to come.
           </p>
         </div>
         <div className={classes["feature-img-container"]}>
